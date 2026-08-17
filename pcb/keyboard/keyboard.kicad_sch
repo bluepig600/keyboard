@@ -5,6 +5,194 @@
 	(uuid "c79e8200-f685-454c-8fea-933957f9caaf")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -646,16 +834,276 @@
 		)
 	)
 	(junction
+		(at 220.98 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01474996-1e57-44b2-b8b9-d5981e51ea16")
+	)
+	(junction
 		(at 213.36 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0afd73c1-eefc-45cf-8ce9-1429e732cb47")
 	)
 	(junction
+		(at 233.68 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0bbec34b-d721-483d-bc64-bc62053e7228")
+	)
+	(junction
+		(at 251.46 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d19f9c8-0b8d-403f-9db3-64230e97a513")
+	)
+	(junction
+		(at 157.48 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1039746e-04bc-4ef3-8136-ee2e48c5c888")
+	)
+	(junction
+		(at 176.53 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10f6bd96-759a-4548-a33c-73604ccc3186")
+	)
+	(junction
+		(at 186.69 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "220dafd5-d78d-4460-98c0-8e793f7fb05c")
+	)
+	(junction
+		(at 210.82 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b492510-5c4a-483d-bf37-b9daadc5b69f")
+	)
+	(junction
+		(at 142.24 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "328a4a88-8622-4f8f-b531-cb2d71f3648c")
+	)
+	(junction
+		(at 215.9 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3472d97a-edb0-494f-a925-a6361579fa53")
+	)
+	(junction
+		(at 167.64 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34e4a7a3-d3e5-4c75-b90c-64545d3533bc")
+	)
+	(junction
+		(at 204.47 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3680c103-07fe-455b-9ae4-ff044a2654b2")
+	)
+	(junction
+		(at 236.22 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e461395-b49f-4154-9520-30f14c673f78")
+	)
+	(junction
+		(at 218.44 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41639b87-fcf9-436c-a817-2bcb6cc9079c")
+	)
+	(junction
+		(at 115.57 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4bf2c4ed-5bcb-4e15-9573-941e02b6749c")
+	)
+	(junction
+		(at 115.57 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "517b18ab-0981-41d1-a4f5-593f62a6f439")
+	)
+	(junction
+		(at 243.84 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "548387e7-f6eb-40b4-83bc-b8acce7fc787")
+	)
+	(junction
+		(at 143.51 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71b5e37d-d493-4165-aab4-5f2cfeb6f3ad")
+	)
+	(junction
+		(at 101.6 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7eb1a797-60b5-4312-b3c3-4bd73aa29f11")
+	)
+	(junction
+		(at 88.9 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8033fe1d-a3bf-4ba7-983d-0bd0e46f7b44")
+	)
+	(junction
+		(at 199.39 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94803dd5-458f-4ca0-88bd-a72ac629a8d0")
+	)
+	(junction
+		(at 227.33 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f2a9ff1-559f-4ab2-98b4-e791e97bc49a")
+	)
+	(junction
+		(at 184.15 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6409c71-f36f-4bdd-9879-bcdaa1084781")
+	)
+	(junction
+		(at 142.24 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6da8aa4-5d43-42da-89cf-c6faaf03e5ea")
+	)
+	(junction
+		(at 201.93 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a73137f1-819c-485d-8448-07be2d03a30a")
+	)
+	(junction
+		(at 194.31 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab4a41ab-fc63-4c07-b8f5-55574e8dbf80")
+	)
+	(junction
+		(at 114.3 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac7d9632-c11f-47bb-8977-c93d8e74f67e")
+	)
+	(junction
+		(at 176.53 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b858e407-21f4-461a-90f2-33140afc9c9b")
+	)
+	(junction
+		(at 88.9 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba95fa1b-bb46-4c5d-b920-886e5ddc184e")
+	)
+	(junction
+		(at 184.15 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdfceed2-58d8-414d-ad99-475102664498")
+	)
+	(junction
+		(at 165.1 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf738a70-5231-4ccf-80fe-f88eca04e4b0")
+	)
+	(junction
+		(at 251.46 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7222ae9-715c-42a5-a9cf-9a66caf20a17")
+	)
+	(junction
+		(at 270.51 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d31e40e8-d515-41f1-89c9-d3dcff4fc7b5")
+	)
+	(junction
+		(at 128.27 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1bf197f-c46a-4a99-9caf-7c91f16707dc")
+	)
+	(junction
+		(at 90.17 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee9cda92-aaff-43ea-a767-857eaaad8f67")
+	)
+	(junction
 		(at 180.34 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8ae5c0c-c4ec-4e2c-97dd-81bb9e977231")
+	)
+	(junction
+		(at 168.91 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fafa322f-e79d-49e1-88d0-58f751919f5c")
+	)
+	(wire
+		(pts
+			(xy 157.48 144.78) (xy 157.48 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01f899cf-58a5-41e0-87c7-88d8e84328fe")
+	)
+	(wire
+		(pts
+			(xy 162.56 185.42) (xy 166.37 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01f9a699-e3be-4f3b-997e-3768c990ddd1")
+	)
+	(wire
+		(pts
+			(xy 114.3 128.27) (xy 90.17 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02dde43d-6fcf-47d1-813f-4d402ab22f20")
+	)
+	(wire
+		(pts
+			(xy 111.76 151.13) (xy 96.52 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06e4beae-c534-44c0-accd-12c6a3b9efeb")
+	)
+	(wire
+		(pts
+			(xy 265.43 148.59) (xy 251.46 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09b2f2ee-ed8e-4a7a-916a-f08ad0900c6b")
 	)
 	(wire
 		(pts
@@ -669,6 +1117,86 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 148.59) (xy 233.68 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b431d87-5441-49d7-8f11-4e5dc4f97c94")
+	)
+	(wire
+		(pts
+			(xy 142.24 128.27) (xy 114.3 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c5d8e3f-2d24-4149-91d8-df5b4b64c816")
+	)
+	(wire
+		(pts
+			(xy 302.26 144.78) (xy 308.61 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ca4dfdf-b125-4687-9d75-bbf463549d8f")
+	)
+	(wire
+		(pts
+			(xy 191.77 166.37) (xy 191.77 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e5725ee-70e7-4ddb-827b-6f47faaa2493")
+	)
+	(wire
+		(pts
+			(xy 186.69 166.37) (xy 172.72 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10cf094b-4a36-4b63-8a43-230253f17446")
+	)
+	(wire
+		(pts
+			(xy 157.48 157.48) (xy 158.75 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10e7b00b-4fff-47ea-8150-f6f5a35645aa")
+	)
+	(wire
+		(pts
+			(xy 176.53 144.78) (xy 176.53 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11dcc365-4f43-412d-8259-c5e4415b54aa")
+	)
+	(wire
+		(pts
+			(xy 184.15 160.02) (xy 165.1 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14abbd0a-656c-451f-8080-8f398cc8851c")
+	)
+	(wire
+		(pts
 			(xy 213.36 105.41) (xy 218.44 105.41)
 		)
 		(stroke
@@ -676,6 +1204,96 @@
 			(type default)
 		)
 		(uuid "156f1bb0-be15-44cc-8931-47b3f009794b")
+	)
+	(wire
+		(pts
+			(xy 237.49 143.51) (xy 237.49 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "177b346a-7f7f-43a5-9f72-757ec4f18e7b")
+	)
+	(wire
+		(pts
+			(xy 204.47 128.27) (xy 204.47 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18237856-c94c-4541-b995-3651193ec5f2")
+	)
+	(wire
+		(pts
+			(xy 138.43 144.78) (xy 138.43 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "187b424d-cfa9-4d4f-816e-c8eaf0489e82")
+	)
+	(wire
+		(pts
+			(xy 241.3 154.94) (xy 241.3 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a7a2549-456a-4599-a7be-934f987391b6")
+	)
+	(wire
+		(pts
+			(xy 149.86 140.97) (xy 149.86 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1beadfc5-5fc4-4a66-82a3-b39c8ec3af36")
+	)
+	(wire
+		(pts
+			(xy 167.64 168.91) (xy 151.13 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cba63a8-da2c-460f-be83-1b94538507f0")
+	)
+	(wire
+		(pts
+			(xy 270.51 128.27) (xy 270.51 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d041d81-d7e8-4fef-95d4-0a7e5549e234")
+	)
+	(wire
+		(pts
+			(xy 220.98 156.21) (xy 220.98 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d542abf-3df0-4f82-b917-abc1fd340082")
+	)
+	(wire
+		(pts
+			(xy 184.15 148.59) (xy 184.15 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dc3d4ff-3216-4515-9ad5-163ab0a0cab7")
 	)
 	(wire
 		(pts
@@ -689,6 +1307,86 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 153.67) (xy 226.06 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eff4803-007d-41d6-890a-31f4cb465e84")
+	)
+	(wire
+		(pts
+			(xy 86.36 135.89) (xy 90.17 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f4313c1-19dd-4297-b7a2-68a98cb1433e")
+	)
+	(wire
+		(pts
+			(xy 199.39 160.02) (xy 199.39 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21553b10-ae31-4518-aacf-156a7226c9b0")
+	)
+	(wire
+		(pts
+			(xy 186.69 142.24) (xy 176.53 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "219d0f10-34c8-4f63-a54a-1005a8a29420")
+	)
+	(wire
+		(pts
+			(xy 111.76 170.18) (xy 111.76 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2365e505-02b3-4784-b591-1bcad2a4aea3")
+	)
+	(wire
+		(pts
+			(xy 270.51 153.67) (xy 259.08 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23bc1228-951c-4183-9241-83188e63e26c")
+	)
+	(wire
+		(pts
+			(xy 242.57 143.51) (xy 242.57 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23e70d1c-f7d6-4ec5-9186-9db4f3441bc3")
+	)
+	(wire
+		(pts
+			(xy 111.76 166.37) (xy 96.52 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "249bd34e-eecb-43a0-8e2e-7237b370b61b")
+	)
+	(wire
+		(pts
 			(xy 146.05 105.41) (xy 180.34 105.41)
 		)
 		(stroke
@@ -696,6 +1394,26 @@
 			(type default)
 		)
 		(uuid "25380df1-9db0-49ff-bc54-00656ebc7b86")
+	)
+	(wire
+		(pts
+			(xy 288.29 156.21) (xy 288.29 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25ff6f79-7dda-41ee-941d-5bb3be8fd4e3")
+	)
+	(wire
+		(pts
+			(xy 176.53 180.34) (xy 184.15 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26433c0b-084d-47af-ae29-563959e5d95d")
 	)
 	(wire
 		(pts
@@ -709,6 +1427,186 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 168.91) (xy 186.69 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27013bdd-1bd8-4137-93bf-21e62eea5d0f")
+	)
+	(wire
+		(pts
+			(xy 128.27 144.78) (xy 128.27 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2751fc38-1671-490d-bbd0-6f87014f9660")
+	)
+	(wire
+		(pts
+			(xy 168.91 128.27) (xy 142.24 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29a018b4-3e18-495b-a008-508d25579531")
+	)
+	(wire
+		(pts
+			(xy 204.47 144.78) (xy 204.47 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a2d7fe3-e96f-4743-8191-af6db7ed82f4")
+	)
+	(wire
+		(pts
+			(xy 204.47 153.67) (xy 191.77 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2aba5d77-9247-49bc-af29-8f8cfc1eabbf")
+	)
+	(wire
+		(pts
+			(xy 204.47 168.91) (xy 204.47 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2aff965b-e87d-4b2d-8929-1f5733431a38")
+	)
+	(wire
+		(pts
+			(xy 220.98 128.27) (xy 204.47 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b269b5a-669c-46b8-954c-e3089b618f62")
+	)
+	(wire
+		(pts
+			(xy 254 154.94) (xy 241.3 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d1b618b-634d-4fb6-be9d-a17ee6d6f4ba")
+	)
+	(wire
+		(pts
+			(xy 220.98 154.94) (xy 209.55 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d900612-03a8-43be-9ced-2b26e641bf4d")
+	)
+	(wire
+		(pts
+			(xy 111.76 135.89) (xy 97.79 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31582758-e071-4576-b0ce-bc99d916b1e7")
+	)
+	(wire
+		(pts
+			(xy 220.98 139.7) (xy 213.36 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31c47081-f21a-49f5-a61d-1bb00f5923ea")
+	)
+	(wire
+		(pts
+			(xy 167.64 148.59) (xy 184.15 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3346ef11-2123-43f3-8547-34fe8a8db111")
+	)
+	(wire
+		(pts
+			(xy 242.57 156.21) (xy 243.84 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34de6358-40f3-4de4-9599-812fb8a0f51f")
+	)
+	(wire
+		(pts
+			(xy 232.41 162.56) (xy 232.41 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "353ef217-9e0e-4f85-962a-76245858c257")
+	)
+	(wire
+		(pts
+			(xy 175.26 153.67) (xy 175.26 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35bcc149-f9ca-4093-baf4-22f1cdba120b")
+	)
+	(wire
+		(pts
+			(xy 115.57 160.02) (xy 88.9 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "376050bb-99d8-4a20-925c-ad442c1a270c")
+	)
+	(wire
+		(pts
+			(xy 85.09 163.83) (xy 88.9 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3873d7fd-5dca-4fc6-889c-bebe3406cb7d")
+	)
+	(wire
+		(pts
+			(xy 138.43 157.48) (xy 138.43 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ae0fb6f-d315-48f4-b4dd-b211e716e926")
+	)
+	(wire
+		(pts
 			(xy 184.15 130.81) (xy 184.15 139.7)
 		)
 		(stroke
@@ -716,6 +1614,486 @@
 			(type default)
 		)
 		(uuid "3aec1b78-35a7-42b7-b611-fc230c5a9a44")
+	)
+	(wire
+		(pts
+			(xy 96.52 151.13) (xy 96.52 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bae3cab-fa1c-4399-8419-78519e1a9bfd")
+	)
+	(wire
+		(pts
+			(xy 215.9 160.02) (xy 232.41 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8b62ff-ac78-42bb-b90c-fd23a2137289")
+	)
+	(wire
+		(pts
+			(xy 215.9 160.02) (xy 215.9 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f02c07a-a0eb-4fb9-a527-3289c5a4101e")
+	)
+	(wire
+		(pts
+			(xy 151.13 168.91) (xy 151.13 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40ee83ae-2a10-437d-8169-ebf1ab3ac5a1")
+	)
+	(wire
+		(pts
+			(xy 237.49 156.21) (xy 237.49 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47933559-c7ca-4cf9-8bb8-148742865bcc")
+	)
+	(wire
+		(pts
+			(xy 288.29 143.51) (xy 288.29 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4837cf2d-c801-4c6b-842e-07423ba61869")
+	)
+	(wire
+		(pts
+			(xy 176.53 142.24) (xy 176.53 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c9de978-66d6-4561-9cab-65491b917b96")
+	)
+	(wire
+		(pts
+			(xy 115.57 160.02) (xy 115.57 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eafbc7f-96ca-4984-9956-6ccc9c64f62c")
+	)
+	(wire
+		(pts
+			(xy 88.9 148.59) (xy 88.9 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5003e797-4e7e-4d01-9473-3a41c2593e0b")
+	)
+	(wire
+		(pts
+			(xy 220.98 166.37) (xy 207.01 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "512c95cd-c416-4311-82f3-eacb508afe88")
+	)
+	(wire
+		(pts
+			(xy 143.51 160.02) (xy 143.51 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "512f8aff-5a33-4025-b27c-c5ab530c0bdc")
+	)
+	(wire
+		(pts
+			(xy 199.39 160.02) (xy 184.15 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51f06921-03d1-49a9-9e37-db79cb45b58d")
+	)
+	(wire
+		(pts
+			(xy 96.52 166.37) (xy 96.52 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5256ab77-d437-42fe-90ea-86495fd296b8")
+	)
+	(wire
+		(pts
+			(xy 204.47 156.21) (xy 204.47 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5264971e-a237-4407-bb3b-0c2c1ba2c723")
+	)
+	(wire
+		(pts
+			(xy 157.48 157.48) (xy 157.48 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "538aaa8d-a9bb-40ba-b300-1bba96583fd4")
+	)
+	(wire
+		(pts
+			(xy 285.75 134.62) (xy 285.75 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5441db51-2268-47c9-9e45-15980fb9ea9c")
+	)
+	(wire
+		(pts
+			(xy 167.64 157.48) (xy 167.64 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54a797d7-893e-464a-8dbe-7c9372153bab")
+	)
+	(wire
+		(pts
+			(xy 201.93 148.59) (xy 201.93 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54ba014b-778e-49ca-b411-8c3f36864b61")
+	)
+	(wire
+		(pts
+			(xy 251.46 128.27) (xy 251.46 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "588131ee-9d79-4f4c-aa81-fe13fd9440ed")
+	)
+	(wire
+		(pts
+			(xy 165.1 160.02) (xy 165.1 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b0d49e0-4653-44ab-936f-4a046456ab1f")
+	)
+	(wire
+		(pts
+			(xy 115.57 148.59) (xy 88.9 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bc08409-cfe3-4e79-93c1-23730471423c")
+	)
+	(wire
+		(pts
+			(xy 213.36 135.89) (xy 212.09 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c7e744f-d958-4c2f-b75e-329924279f6d")
+	)
+	(wire
+		(pts
+			(xy 186.69 128.27) (xy 186.69 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d802175-c6da-4436-8299-816f0870812c")
+	)
+	(wire
+		(pts
+			(xy 142.24 148.59) (xy 142.24 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62ea57f3-cc5d-44d0-8c8d-53509622d71f")
+	)
+	(wire
+		(pts
+			(xy 194.31 156.21) (xy 194.31 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67cc261f-bba7-4f63-ad9c-63019921edf5")
+	)
+	(wire
+		(pts
+			(xy 194.31 180.34) (xy 194.31 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69c59da8-ecd7-48e0-9f30-ce8dd3ed1145")
+	)
+	(wire
+		(pts
+			(xy 101.6 144.78) (xy 101.6 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a3fb64c-60ee-4bc6-ab71-ffb3ec325519")
+	)
+	(wire
+		(pts
+			(xy 128.27 157.48) (xy 128.27 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f0bf602-7e20-492c-b5cf-5793436dbc53")
+	)
+	(wire
+		(pts
+			(xy 308.61 144.78) (xy 308.61 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "708ccd29-23ba-40d6-ab4d-038fa26281ce")
+	)
+	(wire
+		(pts
+			(xy 308.61 134.62) (xy 293.37 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "719bd017-f12e-43b1-9b1f-732d84926eb1")
+	)
+	(wire
+		(pts
+			(xy 167.64 148.59) (xy 142.24 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7258adb0-117c-4365-854d-05f2ad4fddd9")
+	)
+	(wire
+		(pts
+			(xy 251.46 148.59) (xy 233.68 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72d50393-ded6-457e-8c7f-6b479cb6d7c8")
+	)
+	(wire
+		(pts
+			(xy 209.55 154.94) (xy 209.55 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7469545a-9035-481b-adfb-5aed4b65b2ed")
+	)
+	(wire
+		(pts
+			(xy 111.76 144.78) (xy 111.76 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "781459a8-448b-4b78-b4bc-360703178fce")
+	)
+	(wire
+		(pts
+			(xy 143.51 160.02) (xy 115.57 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7821b9c6-c86b-4d33-a541-b034a5c1fc66")
+	)
+	(wire
+		(pts
+			(xy 167.64 140.97) (xy 149.86 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a6f5fb9-5173-4b80-a9bf-7b5155ad9c4a")
+	)
+	(wire
+		(pts
+			(xy 204.47 128.27) (xy 186.69 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ac13158-525c-49bf-91eb-79c7c3307cd7")
+	)
+	(wire
+		(pts
+			(xy 259.08 139.7) (xy 270.51 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bb4fcbe-01cd-4beb-93b0-880fa6207084")
+	)
+	(wire
+		(pts
+			(xy 227.33 156.21) (xy 227.33 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bc1aace-0111-4f2e-8389-96d94569e71e")
+	)
+	(wire
+		(pts
+			(xy 288.29 151.13) (xy 273.05 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bfbc756-1b88-47df-a12b-57e7463f894a")
+	)
+	(wire
+		(pts
+			(xy 149.86 156.21) (xy 149.86 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dd43f85-1a2a-44f0-be1e-5e4deb3fcb6c")
+	)
+	(wire
+		(pts
+			(xy 167.64 148.59) (xy 167.64 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7deb16a0-9e9d-434a-b76b-192bf56ea949")
+	)
+	(wire
+		(pts
+			(xy 233.68 148.59) (xy 218.44 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "801001b6-1c78-4904-9928-194d8daf12cf")
+	)
+	(wire
+		(pts
+			(xy 220.98 143.51) (xy 220.98 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89195a33-cc90-46af-bd8e-61fb54b901c6")
+	)
+	(wire
+		(pts
+			(xy 167.64 144.78) (xy 167.64 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a5cfb3e-58ab-435f-81f4-c84b5ffcd016")
+	)
+	(wire
+		(pts
+			(xy 194.31 144.78) (xy 194.31 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c2dfb75-701a-42f7-87f6-cb30de1002f4")
+	)
+	(wire
+		(pts
+			(xy 270.51 143.51) (xy 270.51 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d5ec466-509b-4e3d-aeaf-16ec1bdd09b4")
+	)
+	(wire
+		(pts
+			(xy 101.6 157.48) (xy 101.6 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8db828c5-be8d-44e4-9ea8-631859ede65c")
 	)
 	(wire
 		(pts
@@ -729,6 +2107,196 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 139.7) (xy 228.6 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91331c61-6bfe-432c-b255-b52ad26bf35a")
+	)
+	(wire
+		(pts
+			(xy 85.09 148.59) (xy 88.9 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97c24b01-1f8e-497b-a150-b969165c0b2d")
+	)
+	(wire
+		(pts
+			(xy 142.24 128.27) (xy 142.24 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "984a04a7-a55b-4a2a-bb58-492ee95f7589")
+	)
+	(wire
+		(pts
+			(xy 226.06 153.67) (xy 226.06 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99792f8b-3b46-463b-b186-ff83f37fc3e5")
+	)
+	(wire
+		(pts
+			(xy 186.69 156.21) (xy 186.69 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c86fcd6-3cf1-4891-87f3-d9b4bf53654c")
+	)
+	(wire
+		(pts
+			(xy 138.43 135.89) (xy 121.92 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dcafd13-3cf9-467e-8aa0-0129a3e4b6b3")
+	)
+	(wire
+		(pts
+			(xy 201.93 148.59) (xy 184.15 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dfe797d-21ee-4db4-a771-5f83c0c534b3")
+	)
+	(wire
+		(pts
+			(xy 220.98 168.91) (xy 220.98 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e547df0-f5ee-49f3-b703-c2d189d4dd11")
+	)
+	(wire
+		(pts
+			(xy 285.75 128.27) (xy 270.51 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e609239-2b4b-4ad0-8b31-b7d2ed4b4b5f")
+	)
+	(wire
+		(pts
+			(xy 204.47 139.7) (xy 194.31 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0420c32-b2a3-4a74-b06b-6fb2896b4c13")
+	)
+	(wire
+		(pts
+			(xy 176.53 168.91) (xy 176.53 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a21c6ad4-5243-4817-80bb-70f10d5d561f")
+	)
+	(wire
+		(pts
+			(xy 184.15 160.02) (xy 184.15 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a517e802-4ad6-4083-8d66-9209429586ca")
+	)
+	(wire
+		(pts
+			(xy 254 168.91) (xy 254 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9ce7e24-7b7a-400d-8d54-ae95c73513f1")
+	)
+	(wire
+		(pts
+			(xy 186.69 153.67) (xy 175.26 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab57c75a-96da-494e-8370-7bb3e2f53b86")
+	)
+	(wire
+		(pts
+			(xy 165.1 160.02) (xy 143.51 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad027fa3-bbd3-4e0c-9387-4aa6a268e7c0")
+	)
+	(wire
+		(pts
+			(xy 218.44 148.59) (xy 201.93 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad9d8ff0-c924-4b3e-97f9-11cb48c77c77")
+	)
+	(wire
+		(pts
+			(xy 237.49 166.37) (xy 223.52 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ade9f9c0-d460-415d-91d3-565423df08d4")
+	)
+	(wire
+		(pts
+			(xy 215.9 160.02) (xy 199.39 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae1bff3a-5dc0-4f12-afcd-69c7876aa0e9")
+	)
+	(wire
+		(pts
+			(xy 254 162.56) (xy 240.03 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aef79ce3-20ba-4e89-af99-1ef2e1e09337")
+	)
+	(wire
+		(pts
 			(xy 213.36 119.38) (xy 166.37 119.38)
 		)
 		(stroke
@@ -739,6 +2307,106 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 128.27) (xy 251.46 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b069f490-afed-49da-a278-30f89711b74e")
+	)
+	(wire
+		(pts
+			(xy 220.98 128.27) (xy 220.98 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1c3a4df-dec9-43fb-8728-37d82accb15f")
+	)
+	(wire
+		(pts
+			(xy 236.22 128.27) (xy 251.46 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2301576-74d8-4f25-9c6b-e501d09240d5")
+	)
+	(wire
+		(pts
+			(xy 114.3 128.27) (xy 114.3 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2545268-1587-475d-a15a-1d1128fd2870")
+	)
+	(wire
+		(pts
+			(xy 191.77 153.67) (xy 191.77 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2786fdf-a069-4e01-a74f-e02c52e66b67")
+	)
+	(wire
+		(pts
+			(xy 138.43 166.37) (xy 123.19 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3dd208a-638e-45d2-87f7-b99d73c66e01")
+	)
+	(wire
+		(pts
+			(xy 186.69 128.27) (xy 168.91 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4e84beb-9f62-4fef-b9ef-b81f784c1e55")
+	)
+	(wire
+		(pts
+			(xy 236.22 128.27) (xy 220.98 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5ae5e30-7d89-413b-9a5f-5521a48faa9c")
+	)
+	(wire
+		(pts
+			(xy 252.73 138.43) (xy 243.84 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5d33055-2219-41be-9d1a-5fcf3cb49816")
+	)
+	(wire
+		(pts
+			(xy 237.49 168.91) (xy 237.49 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5e221af-03b2-46fc-a386-5c8ad7a6d4f3")
+	)
+	(wire
+		(pts
 			(xy 146.05 130.81) (xy 180.34 130.81)
 		)
 		(stroke
@@ -746,6 +2414,16 @@
 			(type default)
 		)
 		(uuid "b7f71857-63c5-4ebe-a5ac-dc8853997224")
+	)
+	(wire
+		(pts
+			(xy 213.36 139.7) (xy 213.36 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bba45537-dc6d-46da-b31e-d3b3796647eb")
 	)
 	(wire
 		(pts
@@ -779,6 +2457,116 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 128.27) (xy 236.22 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf25da76-ab7e-462a-9c9d-3ba59f526642")
+	)
+	(wire
+		(pts
+			(xy 138.43 151.13) (xy 123.19 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf8c7175-b778-4edc-9406-fe7d5434580c")
+	)
+	(wire
+		(pts
+			(xy 251.46 148.59) (xy 251.46 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfdf66e8-ef6a-4010-b9b4-63fd9d968bdd")
+	)
+	(wire
+		(pts
+			(xy 168.91 128.27) (xy 168.91 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c045d2ac-72da-411a-afb6-fbc01f755850")
+	)
+	(wire
+		(pts
+			(xy 186.69 144.78) (xy 186.69 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0f280fd-eb5f-4fc8-a9e3-16775d406717")
+	)
+	(wire
+		(pts
+			(xy 88.9 160.02) (xy 88.9 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1b5dda6-5327-4cf8-a44c-d34a6bd7456b")
+	)
+	(wire
+		(pts
+			(xy 123.19 166.37) (xy 123.19 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c354ede0-c7c5-4aaf-8310-e4e018e20cc7")
+	)
+	(wire
+		(pts
+			(xy 194.31 185.42) (xy 173.99 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3b5e498-9a2b-4fd5-94e8-0710a95453cb")
+	)
+	(wire
+		(pts
+			(xy 90.17 128.27) (xy 90.17 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3ce0f70-bcdc-40cc-a3b1-2f6c05c0dbe1")
+	)
+	(wire
+		(pts
+			(xy 176.53 156.21) (xy 176.53 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c94216f5-4493-46f9-b5bd-203a3f0aea90")
+	)
+	(wire
+		(pts
+			(xy 167.64 170.18) (xy 167.64 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9c8cb42-cd1b-4ae5-b64d-470975f939d1")
+	)
+	(wire
+		(pts
 			(xy 165.1 139.7) (xy 165.1 110.49)
 		)
 		(stroke
@@ -786,6 +2574,206 @@
 			(type default)
 		)
 		(uuid "caaa0b72-03fc-44a3-be45-847e6abbb983")
+	)
+	(wire
+		(pts
+			(xy 227.33 143.51) (xy 227.33 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc3bd0b5-9d5c-48af-8880-27373232f4ae")
+	)
+	(wire
+		(pts
+			(xy 259.08 139.7) (xy 259.08 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cca727ed-4b06-4c26-beed-9a17d6da4934")
+	)
+	(wire
+		(pts
+			(xy 210.82 143.51) (xy 210.82 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce0bcfa5-1ea8-4861-8f3b-995cb94b6cc9")
+	)
+	(wire
+		(pts
+			(xy 265.43 151.13) (xy 265.43 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf57714e-1e7e-45e3-ae42-05aa8974fd7e")
+	)
+	(wire
+		(pts
+			(xy 270.51 156.21) (xy 270.51 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf87f132-befc-4ec6-b246-4b495a933aa8")
+	)
+	(wire
+		(pts
+			(xy 288.29 135.89) (xy 278.13 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfcdf3d9-5dd9-4f6c-b800-8ee0424a540a")
+	)
+	(wire
+		(pts
+			(xy 194.31 139.7) (xy 194.31 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d437b693-31ba-4eb7-b4cf-d3e86befc61d")
+	)
+	(wire
+		(pts
+			(xy 207.01 166.37) (xy 207.01 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5532aea-98dd-4ed6-bc0c-f4d20c970f32")
+	)
+	(wire
+		(pts
+			(xy 142.24 148.59) (xy 115.57 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d59608b4-976b-47c7-b82a-19e99096595a")
+	)
+	(wire
+		(pts
+			(xy 210.82 156.21) (xy 210.82 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6904bbc-61cf-498d-b141-cd04c13f6e67")
+	)
+	(wire
+		(pts
+			(xy 278.13 143.51) (xy 278.13 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8241b80-3429-4529-9dbc-fb2700f902c5")
+	)
+	(wire
+		(pts
+			(xy 218.44 148.59) (xy 218.44 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8c1bc5c-0b85-4435-834c-071e95b9ced6")
+	)
+	(wire
+		(pts
+			(xy 228.6 135.89) (xy 228.6 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df906607-457a-4b27-b429-20bb777366ed")
+	)
+	(wire
+		(pts
+			(xy 111.76 157.48) (xy 111.76 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e44676b8-acd0-4d23-a1b3-bef52e93f9a5")
+	)
+	(wire
+		(pts
+			(xy 172.72 166.37) (xy 172.72 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5cf050c-0cc5-4993-9f16-ff177412b7ae")
+	)
+	(wire
+		(pts
+			(xy 259.08 153.67) (xy 259.08 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9a278b3-69e1-4839-ad9e-19b297c363d7")
+	)
+	(wire
+		(pts
+			(xy 254 156.21) (xy 254 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9ffc8cd-be20-4094-a7bf-df34dcbc8568")
+	)
+	(wire
+		(pts
+			(xy 115.57 148.59) (xy 115.57 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea458775-8863-4c01-869d-0434306931ee")
+	)
+	(wire
+		(pts
+			(xy 243.84 138.43) (xy 243.84 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb07069d-e8bc-429d-9f5d-e041b531e08f")
+	)
+	(wire
+		(pts
+			(xy 243.84 156.21) (xy 243.84 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edda4b4b-2d2b-4aeb-b433-08cc5b57a282")
 	)
 	(wire
 		(pts
@@ -797,6 +2785,66 @@
 		)
 		(uuid "f49225a7-6515-4d72-993d-b1eb0c549014")
 	)
+	(wire
+		(pts
+			(xy 138.43 170.18) (xy 138.43 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5da4f8c-d2ec-408f-91c3-052400b5a8cb")
+	)
+	(wire
+		(pts
+			(xy 204.47 166.37) (xy 191.77 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa353d8a-98a9-4ab3-8bf3-146c195af4ed")
+	)
+	(wire
+		(pts
+			(xy 223.52 166.37) (xy 223.52 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc5c1dd2-8940-4101-a450-676e851783c6")
+	)
+	(wire
+		(pts
+			(xy 167.64 156.21) (xy 149.86 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcf735ed-ebaa-45be-8d1e-7e3962be9f90")
+	)
+	(wire
+		(pts
+			(xy 260.35 143.51) (xy 260.35 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff17c96f-be58-4774-9163-4c06a0d0cd57")
+	)
+	(wire
+		(pts
+			(xy 252.73 143.51) (xy 252.73 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fff6d54b-ff42-4ef1-be9c-c86e46c8d6fe")
+	)
 	(label "col9"
 		(at 194.31 115.57 0)
 		(effects
@@ -807,147 +2855,17 @@
 		)
 		(uuid "04b89ab7-0047-4103-b214-ea691babbfaf")
 	)
-	(label "gnd"
-		(at 227.33 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0557e705-5cb0-428e-bdb1-b66a985a36ab")
-	)
-	(label "gnd"
-		(at 227.33 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "05ebb19c-f6a0-415e-b998-a9104522184d")
-	)
-	(label "gnd"
-		(at 176.53 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "060f9a2e-7e14-48d0-a6da-a3edee6a7d02")
-	)
-	(label "row1"
-		(at 167.64 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "06b81f2d-7140-4456-9541-75bbaf23618e")
-	)
-	(label "gnd"
-		(at 243.84 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "06e59a2c-1598-4387-8145-a686fa5af7a0")
-	)
-	(label "gnd"
-		(at 157.48 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "08bfbd91-bf73-49fd-a322-a99994fd4029")
-	)
-	(label "row1"
-		(at 220.98 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "08ca8925-db8e-4977-b406-05bfe3730348")
-	)
 	(label "col2"
-		(at 144.78 157.48 0)
+		(at 128.27 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "0940faf0-1d5e-41b0-9a4e-e8940e08c19f")
+		(uuid "1a491095-fd0f-479f-9f7b-2185e03b994e")
 	)
-	(label "row1"
-		(at 237.49 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0b87ad53-a720-4887-b59d-97aa568c29d9")
-	)
-	(label "row2"
-		(at 237.49 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "168a577c-60ad-4d9f-bcf3-c98574c94466")
-	)
-	(label "gnd"
-		(at 210.82 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "16e804fa-6276-4e65-a6ec-46c016f9a7eb")
-	)
-	(label "row1"
-		(at 125.73 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "17e45a44-05f3-4b07-8460-6e9cd890a5c9")
-	)
-	(label "gnd"
-		(at 184.15 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1d198332-0e71-4dbe-9d48-a4874bbf3248")
-	)
-	(label "gnd"
-		(at 260.35 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "26f66bc1-dac8-4800-9026-7a68c598e5d4")
-	)
-	(label "gnd"
+	(label "col10"
 		(at 278.13 143.51 0)
 		(effects
 			(font
@@ -955,87 +2873,27 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "283e2d54-f7a8-4997-9851-f864babd57c0")
+		(uuid "29c4429f-93d1-4da5-ba21-ea2f60c39487")
 	)
-	(label "col6"
-		(at 220.98 156.21 0)
+	(label "col7"
+		(at 227.33 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "2de0eda6-72e9-473a-9917-6bac5d1bdf66")
+		(uuid "30562a16-f66d-4768-bd3e-5e74c25f5f24")
 	)
-	(label "gnd"
-		(at 210.82 168.91 0)
+	(label "col11"
+		(at 292.1 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "30d64dce-7694-47f9-bb6f-29702be62754")
-	)
-	(label "col2"
-		(at 138.43 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "312018e1-d8e5-4102-b841-8150e0cb4671")
-	)
-	(label "col9"
-		(at 270.51 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "33714f0d-73c4-4cc7-9ed3-81c42c334f4b")
-	)
-	(label "col4"
-		(at 194.31 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "34dfc372-910f-43a8-aa23-139fbe81008b")
-	)
-	(label "col8"
-		(at 252.73 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3fbf9585-e1e0-4162-94e3-ded43c9dd079")
-	)
-	(label "row2"
-		(at 204.47 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "41c42c51-3a89-416f-815e-ef43c24b5fe0")
-	)
-	(label "col5"
-		(at 204.47 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "474c283c-671b-40b5-9557-a5816a8d1eb2")
+		(uuid "3fa04fbf-0687-45f4-b01a-0b4f03bffc38")
 	)
 	(label "col10"
 		(at 194.31 118.11 0)
@@ -1047,16 +2905,6 @@
 		)
 		(uuid "47fbd18d-f777-48e1-bab4-4ac764a8da5e")
 	)
-	(label "gnd"
-		(at 260.35 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "486f62f6-f643-432c-9d50-ae9e985ae33f")
-	)
 	(label "col6"
 		(at 132.08 125.73 0)
 		(effects
@@ -1067,75 +2915,25 @@
 		)
 		(uuid "494a8260-e720-4450-a123-c878d0a1fdd2")
 	)
-	(label "col7"
-		(at 237.49 156.21 0)
+	(label "row4"
+		(at 162.56 185.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "49ec51f2-97d1-4c3d-9f38-1038a9efeb2f")
+		(uuid "4dabc2f3-497c-4d65-884c-b7ad49338c91")
 	)
-	(label "gnd"
-		(at 115.57 157.48 0)
+	(label "col5"
+		(at 194.31 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "4a94d231-0caa-478a-a442-389f1a940685")
-	)
-	(label "row2"
-		(at 254 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "518efcaa-1f16-4819-842c-adcb448ae92e")
-	)
-	(label "col10"
-		(at 288.29 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "548e41cb-caec-44dc-bd9e-7a152c8a37d1")
-	)
-	(label "row2"
-		(at 144.78 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "554ae402-b723-4d0d-a261-0ac946806922")
-	)
-	(label "gnd"
-		(at 176.53 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "57ec83f5-35f7-46a1-af5e-a578f4fbf165")
-	)
-	(label "row3"
-		(at 168.91 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "58da9fdb-c375-4127-9f56-5c5a7d217ff8")
+		(uuid "53be3640-7f8e-4b4a-8e34-04e5f6cc0db4")
 	)
 	(label "col2"
 		(at 160.02 123.19 0)
@@ -1147,15 +2945,15 @@
 		)
 		(uuid "59ed1c20-38ee-4293-b13d-5240b9e5b3e7")
 	)
-	(label "col2"
-		(at 144.78 170.18 0)
+	(label "row3"
+		(at 85.09 163.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "5bb34904-4ee0-4f2e-9489-c9f9b52729d5")
+		(uuid "5b8550ee-5bf2-44c8-a4c2-ee52cfabafac")
 	)
 	(label "row3"
 		(at 160.02 115.57 0)
@@ -1167,26 +2965,6 @@
 		)
 		(uuid "5d5fa0d7-0748-4228-8fe0-c69e1177c91a")
 	)
-	(label "row2"
-		(at 186.69 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5eb8bd04-7f0c-40be-9cff-c932a6b541bd")
-	)
-	(label "gnd"
-		(at 227.33 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5fe21e51-468e-4bfe-9407-efffab243b50")
-	)
 	(label "row4"
 		(at 160.02 118.11 0)
 		(effects
@@ -1196,66 +2974,6 @@
 			(justify left bottom)
 		)
 		(uuid "5fe403de-e6e0-4d2b-8272-f548086fa961")
-	)
-	(label "row1"
-		(at 138.43 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "65c70fe6-4bdf-4941-9ca0-3a09dd4c52de")
-	)
-	(label "col8"
-		(at 254 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "66859666-8389-4706-b0bd-192375c72cb7")
-	)
-	(label "col1"
-		(at 125.73 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "68575e66-1066-4f17-8e58-c9f378e81023")
-	)
-	(label "row2"
-		(at 288.29 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "692c8734-2766-44e3-be09-5701ee74ed87")
-	)
-	(label "col6"
-		(at 220.98 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "69d18747-fdf1-4173-bfbf-d075aa990552")
-	)
-	(label "row2"
-		(at 168.91 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6a415b93-7b9c-4059-940a-8c301a943f6e")
 	)
 	(label "col7"
 		(at 194.31 110.49 0)
@@ -1267,45 +2985,25 @@
 		)
 		(uuid "6b01e401-1d21-4f7e-806c-fb2b90591668")
 	)
-	(label "gnd"
-		(at 278.13 156.21 0)
+	(label "col8"
+		(at 242.57 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "75fe5156-a60c-4c24-a70b-44638003a66a")
+		(uuid "7497fd62-93f6-4a26-b326-9d61753b71d3")
 	)
-	(label "gnd"
-		(at 146.05 130.81 0)
+	(label "col3"
+		(at 157.48 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "77b07004-2686-4e70-8a90-fcf909447709")
-	)
-	(label "col10"
-		(at 288.29 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "77e89a1f-93b9-46c6-b7dc-8e90c1dc43f6")
-	)
-	(label "gnd"
-		(at 292.1 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7820269e-3728-45bb-87aa-0b07f33c2c23")
+		(uuid "76cbb1be-e5bd-4058-aa75-61fb46f1e08b")
 	)
 	(label "row1"
 		(at 160.02 110.49 0)
@@ -1316,136 +3014,6 @@
 			(justify left bottom)
 		)
 		(uuid "78440086-327a-4dd9-96cf-fdda2252e0b9")
-	)
-	(label "col1"
-		(at 125.73 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a87b709-da52-4d7c-9864-a3aa0a7c4ef1")
-	)
-	(label "gnd"
-		(at 115.57 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7ea6ac95-2797-4dbc-b04a-9eb87a7f0db9")
-	)
-	(label "col8"
-		(at 254 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "85340bb4-88d3-48e9-ba94-6c4913d835d6")
-	)
-	(label "row3"
-		(at 204.47 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "87c32f13-73c8-4916-adf0-5527a39c1a83")
-	)
-	(label "gnd"
-		(at 210.82 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8af35331-9e57-437b-a95e-7e58c0552c1d")
-	)
-	(label "gnd"
-		(at 134.62 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8c464e65-7aad-4dc3-9b81-6766294bb12d")
-	)
-	(label "col6"
-		(at 220.98 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8f8beea4-3da5-4a60-96f1-e585f458c1e5")
-	)
-	(label "col3"
-		(at 167.64 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "92fc7518-9121-4dd9-8c96-559c24e7bd4a")
-	)
-	(label "row3"
-		(at 186.69 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9314d352-add3-42e8-b913-80708f0e7ff7")
-	)
-	(label "row4"
-		(at 194.31 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "93687da2-0478-4448-a6c5-6df42176e1a3")
-	)
-	(label "gnd"
-		(at 134.62 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "946ebee1-683e-4f8e-bdb6-b7e9001db583")
-	)
-	(label "row3"
-		(at 144.78 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "97b472da-2361-4921-a0fd-30ca656cb256")
-	)
-	(label "row1"
-		(at 186.69 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a03d5487-2c1a-4bc9-8820-831abdb83fcd")
 	)
 	(label "col1"
 		(at 160.02 120.65 0)
@@ -1467,55 +3035,15 @@
 		)
 		(uuid "a3530295-fa95-4d94-b529-bd36de752dc7")
 	)
-	(label "row1"
-		(at 302.26 144.78 0)
+	(label "col1"
+		(at 101.6 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "a47e7348-a393-4ab0-9500-a6f136d83938")
-	)
-	(label "gnd"
-		(at 158.75 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a84643ab-ed73-4f18-8bdf-62e86dbd1104")
-	)
-	(label "col3"
-		(at 168.91 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a9754fdb-8c25-45cb-a650-26bfd9d407b2")
-	)
-	(label "col3"
-		(at 168.91 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a9b6b17d-b2e4-4599-968d-abe729e6a08e")
-	)
-	(label "gnd"
-		(at 176.53 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa22ee1f-69e4-4210-aaf0-02b7d2811307")
+		(uuid "a9056f92-c67a-4f03-bb53-65bf16d6d25f")
 	)
 	(label "col5"
 		(at 132.08 123.19 0)
@@ -1527,46 +3055,6 @@
 		)
 		(uuid "ac112026-ffb4-4e52-aa47-4b347f1df4b9")
 	)
-	(label "gnd"
-		(at 194.31 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b0b49946-fd63-426c-9d6a-42249bcb4eb2")
-	)
-	(label "row1"
-		(at 252.73 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ba146429-6435-430c-9d57-51e1900a7907")
-	)
-	(label "gnd"
-		(at 128.27 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bc89c88c-9ab2-4869-bc10-bfb3bb818c9a")
-	)
-	(label "row1"
-		(at 204.47 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bc9dfdf1-866a-4c33-8c5e-e2758f0af04e")
-	)
 	(label "col11"
 		(at 194.31 120.65 0)
 		(effects
@@ -1577,65 +3065,15 @@
 		)
 		(uuid "bdaf794f-58cd-4a03-87f4-311c0ea4ff21")
 	)
-	(label "col5"
-		(at 204.47 156.21 0)
+	(label "col9"
+		(at 260.35 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c291bd44-9317-421d-b8ad-485ebcea0389")
-	)
-	(label "col5"
-		(at 204.47 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c3541c27-f3f7-4a0c-88b3-33a02d236c4a")
-	)
-	(label "gnd"
-		(at 115.57 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c386fd89-e8ab-4ea8-b938-e789094c887d")
-	)
-	(label "col4"
-		(at 186.69 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c4740c1b-bf34-4f23-be77-2e4dfa744600")
-	)
-	(label "row2"
-		(at 270.51 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c6d71791-8987-4ece-a4b0-8c8d327b8e27")
-	)
-	(label "row3"
-		(at 254 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ca3b09d7-330e-41a8-ba3c-88057a6196ae")
+		(uuid "c3cd355c-d303-4852-b6cf-e2642fe9cb12")
 	)
 	(label "col3"
 		(at 160.02 125.73 0)
@@ -1657,16 +3095,6 @@
 		)
 		(uuid "cbc69560-db06-4754-9fe4-9bd5508eb1ca")
 	)
-	(label "col11"
-		(at 302.26 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cd124b90-3dfa-417c-9c44-b3c8c37fa45c")
-	)
 	(label "col8"
 		(at 194.31 113.03 0)
 		(effects
@@ -1677,185 +3105,249 @@
 		)
 		(uuid "cef41f9e-cd31-4cf1-9b06-27e99f01bae6")
 	)
-	(label "col4"
-		(at 186.69 168.91 0)
+	(label "col6"
+		(at 210.82 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "cfea9555-8926-4334-b4ce-deaf0803eafa")
-	)
-	(label "gnd"
-		(at 158.75 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d0b0fdfc-3c3f-44ce-90d1-96e1c3126f92")
-	)
-	(label "row3"
-		(at 125.73 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d26136cf-f73c-445c-84fe-c77bfcf711da")
-	)
-	(label "gnd"
-		(at 242.57 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d3149f4d-7cad-4240-8899-4759abbb7f1b")
-	)
-	(label "row2"
-		(at 125.73 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d8c28807-ed97-48ee-974b-db54b8f393ee")
-	)
-	(label "row1"
-		(at 288.29 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d992a4f4-9a0f-492c-b830-ecd838285774")
-	)
-	(label "row3"
-		(at 220.98 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e8a45290-2112-4ce4-97f2-66378860c6c0")
-	)
-	(label "gnd"
-		(at 194.31 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e8d1d124-be0e-4921-a27c-1c1b7d9539fa")
-	)
-	(label "row1"
-		(at 270.51 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "eb18c45b-09f3-4bd6-b520-4f72b37bffb3")
-	)
-	(label "col7"
-		(at 237.49 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ed4c0e7c-860e-486d-860d-0b68932b6c11")
-	)
-	(label "col1"
-		(at 125.73 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "edc1e098-3d15-4dee-aa4c-22c9bcaf01ba")
-	)
-	(label "col9"
-		(at 270.51 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f18d89cd-4eb1-42ce-b57c-402f9df9391c")
-	)
-	(label "gnd"
-		(at 194.31 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f72cd686-45f0-4a19-aa3b-1f9a7717a484")
-	)
-	(label "col7"
-		(at 237.49 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fb38144c-faa6-48ba-aec8-c339c1aeb758")
+		(uuid "ddf5843c-5bd6-452b-936e-83135419a380")
 	)
 	(label "col4"
-		(at 186.69 144.78 0)
+		(at 176.53 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "fb961a8d-6deb-4134-848a-b5c73eabb2d4")
-	)
-	(label "row3"
-		(at 237.49 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fd511652-5d67-48a7-b159-2f2825e1d3df")
+		(uuid "e8e84662-55a8-482d-bbce-64274d616d2a")
 	)
 	(label "row2"
-		(at 220.98 156.21 0)
+		(at 85.09 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "fec8ab1a-1b86-4085-8b1e-3e280896dffe")
+		(uuid "ecac895c-bc3c-45c7-b036-bddd15a0b6ce")
 	)
-	(label "gnd"
-		(at 243.84 168.91 0)
+	(label "row1"
+		(at 86.36 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "ff357fbe-5494-4d93-a1c0-46520a35309f")
+		(uuid "ffb33687-8789-4eed-a9b4-06bfcc5ae392")
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 119.38 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04168cc0-de3d-4fe0-8c3a-ed7e2d563089")
+		(property "Reference" "D13"
+			(at 119.38 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 119.38 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 119.38 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 119.38 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 119.38 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c7e59de9-c544-453b-a496-801a9725865b")
+		)
+		(pin "1"
+			(uuid "8aa3b3f0-3944-444d-bdef-592ab1f9e614")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 119.38 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "049d1c4b-5a1a-4ea6-97ae-693ea66eb708")
+		(property "Reference" "D23"
+			(at 119.38 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 119.38 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 119.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 119.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 119.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c97cd99d-1c29-409e-926f-75e07830fad7")
+		)
+		(pin "1"
+			(uuid "1ee8c8b8-f56e-482c-8104-7ecba7f77361")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
@@ -2018,6 +3510,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 146.05 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1078ada0-d97c-4030-b42f-bd4f478176fb")
+		(property "Reference" "D2"
+			(at 146.05 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 146.05 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 146.05 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 146.05 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 146.05 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "10b1ec78-458b-4101-8ebb-a0c66cdcf588")
+		)
+		(pin "1"
+			(uuid "ebbc7799-2d66-42bd-bfcf-8785c4b634cc")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 213.36 115.57 0)
 		(unit 1)
@@ -2094,6 +3688,210 @@
 			(project "keyboard"
 				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 146.05 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1d64cc63-87e5-4a04-9fb3-b510d01b52c8")
+		(property "Reference" "D14"
+			(at 146.05 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 146.05 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 146.05 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 146.05 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 146.05 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ef348a35-f921-4df6-8330-5b8b0d97f2d6")
+		)
+		(pin "1"
+			(uuid "a4be4dbe-1dc7-4d47-8df1-e3766fc01824")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 92.71 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1da49a88-802b-43e4-94dc-46c3074ad88f")
+		(property "Reference" "D22"
+			(at 92.71 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 92.71 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 92.71 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 92.71 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 92.71 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "de8e630d-d4b5-4aec-9031-3d412440b20f")
+		)
+		(pin "1"
+			(uuid "94baf0a8-1dea-4217-bc93-05671f9324d6")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -2377,6 +4175,210 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 289.56 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25374f21-af35-48d6-a0ae-83c9c678cdc2")
+		(property "Reference" "D10"
+			(at 289.56 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 289.56 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 289.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 289.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 289.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 289.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3dc4be50-9d3a-409a-b456-5015f31a7061")
+		)
+		(pin "1"
+			(uuid "1c541549-a799-4a07-9e7e-2940a36b2e90")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 255.27 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28490573-b7b1-4a1c-becb-5308d1c8750d")
+		(property "Reference" "D20"
+			(at 255.27 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 255.27 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 255.27 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 255.27 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 255.27 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "57fa3141-e8e6-4785-a4f1-9de2cc2f724b")
+		)
+		(pin "1"
+			(uuid "de539c9f-ecac-4ce3-999a-2b960af1f851")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 265.43 156.21 0)
 		(unit 1)
@@ -2619,6 +4621,210 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 269.24 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "41633873-a762-4292-908c-6df3518f80d2")
+		(property "Reference" "D21"
+			(at 269.24 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 269.24 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 269.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 269.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 269.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "71d0ef2f-2cb8-4717-b668-8858478449b7")
+		)
+		(pin "1"
+			(uuid "876a9971-40bf-4d9f-841e-fd3d3bebb64b")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 224.79 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44d8d894-ba0b-4fd3-93ee-8301d971ae5b")
+		(property "Reference" "D6"
+			(at 224.79 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 224.79 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 224.79 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 224.79 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 224.79 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e72910f9-7ecd-4239-9b01-6cd66bf5edd7")
+		)
+		(pin "1"
+			(uuid "2e465cef-9259-496b-b23d-5736f484fa39")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 199.39 156.21 0)
 		(unit 1)
@@ -2700,7 +4906,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 163.83 156.21 0)
+		(at 162.56 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2711,7 +4917,7 @@
 		(fields_autoplaced yes)
 		(uuid "479c84de-e49e-4b4c-9a9b-9980ae397ca2")
 		(property "Reference" "SWd"
-			(at 163.83 148.59 0)
+			(at 162.56 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2721,7 +4927,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 163.83 151.13 0)
+			(at 162.56 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2731,7 +4937,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 163.83 151.13 0)
+			(at 162.56 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2742,7 +4948,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 151.13 0)
+			(at 162.56 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2753,7 +4959,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 163.83 156.21 0)
+			(at 162.56 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2859,8 +5065,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 120.65 170.18 0)
+		(lib_id "Device:D")
+		(at 171.45 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2869,9 +5075,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4cca122e-2b97-419d-9ca0-17436e28073f")
-		(property "Reference" "SWz"
-			(at 120.65 162.56 0)
+		(uuid "4b86a83c-2176-4d17-b1fc-fef97aac2a2e")
+		(property "Reference" "D15"
+			(at 171.45 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2880,8 +5086,8 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 120.65 165.1 0)
+		(property "Value" "D"
+			(at 171.45 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2890,8 +5096,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 120.65 165.1 0)
+		(property "Footprint" ""
+			(at 171.45 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2902,7 +5108,109 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 165.1 0)
+			(at 171.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 171.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 171.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 171.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "13b6d5c1-764b-4d70-8596-e5b2869a80b1")
+		)
+		(pin "1"
+			(uuid "491887d4-7496-483a-a547-9e5ea42a94ca")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 106.68 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4cca122e-2b97-419d-9ca0-17436e28073f")
+		(property "Reference" "SWz"
+			(at 106.68 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 106.68 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+			(at 106.68 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2913,7 +5221,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 170.18 0)
+			(at 106.68 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2933,6 +5241,108 @@
 			(project "keyboard"
 				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
 					(reference "SWz")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 208.28 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "50d11997-3e1a-4099-a2da-c27f63e71f80")
+		(property "Reference" "D5"
+			(at 208.28 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 208.28 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 208.28 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 208.28 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 208.28 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0831689c-0a49-4837-8bb5-f0d6f84a16d9")
+		)
+		(pin "1"
+			(uuid "45e6d2be-a3d7-468a-91f4-89805988d878")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -3020,7 +5430,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 139.7 170.18 0)
+		(at 133.35 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3031,7 +5441,7 @@
 		(fields_autoplaced yes)
 		(uuid "620814a7-0bf0-4508-826a-85140b29e2c1")
 		(property "Reference" "SWx"
-			(at 139.7 162.56 0)
+			(at 133.35 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3041,7 +5451,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 139.7 165.1 0)
+			(at 133.35 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3051,7 +5461,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 139.7 165.1 0)
+			(at 133.35 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3062,7 +5472,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 165.1 0)
+			(at 133.35 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3073,7 +5483,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 139.7 170.18 0)
+			(at 133.35 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3093,6 +5503,108 @@
 			(project "keyboard"
 				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
 					(reference "SWx")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 255.27 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63ca041b-ac83-4c09-9d8e-702ed99ca850")
+		(property "Reference" "D8"
+			(at 255.27 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 255.27 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 255.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 255.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 255.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "036b5230-f3fe-4731-9115-1c761809d978")
+		)
+		(pin "1"
+			(uuid "c02ecb80-78b3-4a9c-ac63-d8641e47db5a")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -3179,8 +5691,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 120.65 157.48 0)
+		(lib_id "Device:D")
+		(at 237.49 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3189,9 +5701,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "749e67d9-a00c-46de-bd79-58252b04b896")
-		(property "Reference" "SWa"
-			(at 120.65 149.86 0)
+		(uuid "6cfe55e7-4e3a-4e46-927a-5a4c2b46d17b")
+		(property "Reference" "D19"
+			(at 237.49 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3200,8 +5712,8 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 120.65 152.4 0)
+		(property "Value" "D"
+			(at 237.49 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3210,8 +5722,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 120.65 152.4 0)
+		(property "Footprint" ""
+			(at 237.49 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3222,7 +5734,211 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 152.4 0)
+			(at 237.49 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 237.49 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 237.49 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 237.49 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "76fc196a-645f-4aaf-ad2d-c0d00b203279")
+		)
+		(pin "1"
+			(uuid "7a1b6561-ad3e-4a23-b6ab-228929dd119c")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 172.72 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73fe89ae-8188-4006-980d-b721117b436f")
+		(property "Reference" "D3"
+			(at 172.72 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 172.72 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 172.72 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 172.72 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 172.72 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "73670f2d-ddf9-47fc-b714-9876f9191570")
+		)
+		(pin "1"
+			(uuid "aea9cf4c-2943-44af-b09b-be234b06bcbe")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 106.68 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "749e67d9-a00c-46de-bd79-58252b04b896")
+		(property "Reference" "SWa"
+			(at 106.68 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 106.68 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+			(at 106.68 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3233,7 +5949,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 157.48 0)
+			(at 106.68 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3616,6 +6332,312 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 118.11 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "801308db-9ee2-4b36-9054-eda9c7588bcd")
+		(property "Reference" "D1"
+			(at 118.11 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 118.11 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 118.11 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 118.11 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 118.11 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ef2265fc-57ec-4040-a034-10fba253c2f4")
+		)
+		(pin "1"
+			(uuid "c61b69e0-f986-4d51-94c3-b47ec45bdaf3")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 236.22 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "820f1f21-9c4f-4dda-8fda-370e4026bbec")
+		(property "Reference" "D29"
+			(at 236.22 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 236.22 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 236.22 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 236.22 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 236.22 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c95a7ddb-0d1b-4061-959a-b98543f4c4e0")
+		)
+		(pin "1"
+			(uuid "5adc149b-de7c-42e8-befe-01fb35d0b2b8")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 240.03 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "827ef5f8-7367-44ca-8b17-e3a374fb62ff")
+		(property "Reference" "D7"
+			(at 240.03 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 240.03 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d4bf8f21-022e-486e-bb08-0b595a20913e")
+		)
+		(pin "1"
+			(uuid "bc12803a-20e9-4b8d-9d9d-9ff324e6e612")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 232.41 168.91 0)
 		(unit 1)
@@ -3690,6 +6712,108 @@
 			(project "keyboard"
 				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
 					(reference "SWm")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 93.98 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ac9cb63-ce73-4119-a043-b5bc0b36216f")
+		(property "Reference" "D11"
+			(at 93.98 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 93.98 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 93.98 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 93.98 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 93.98 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "47be3e08-d8fe-4d1d-8a40-83301f28e4ab")
+		)
+		(pin "1"
+			(uuid "fc74f519-4114-4d28-9b04-5a3e18482925")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -3776,8 +6900,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 139.7 157.48 0)
+		(lib_id "Device:D")
+		(at 222.25 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3786,9 +6910,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9f213566-4fa1-442d-ad12-caca53f0d466")
-		(property "Reference" "SWs"
-			(at 139.7 149.86 0)
+		(uuid "91285c36-7717-411b-ad78-7e56bd61e1e9")
+		(property "Reference" "D18"
+			(at 222.25 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3797,8 +6921,8 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 139.7 152.4 0)
+		(property "Value" "D"
+			(at 222.25 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3807,8 +6931,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 139.7 152.4 0)
+		(property "Footprint" ""
+			(at 222.25 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3819,7 +6943,415 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 152.4 0)
+			(at 222.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 222.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 222.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 222.25 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6a9fa0b6-4b37-48a1-b964-a5d0f156e384")
+		)
+		(pin "1"
+			(uuid "d6cf90c8-db25-4265-885c-2e3b05054819")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 147.32 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92e5d925-d344-4f5b-8150-b29ffb42b7c9")
+		(property "Reference" "D24"
+			(at 147.32 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 147.32 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 147.32 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 147.32 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 147.32 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "323d3d49-e619-493f-9b89-8838331bd9a3")
+		)
+		(pin "1"
+			(uuid "b05790a3-9671-430b-9dab-aa89d26d38c0")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 205.74 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "942f60a1-da5b-4c05-b7e1-605a3e02c2ea")
+		(property "Reference" "D17"
+			(at 205.74 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 205.74 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 205.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 205.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 205.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f0e66bed-689f-4362-998e-8c54b77da9ad")
+		)
+		(pin "1"
+			(uuid "4bb601df-bbd8-4db8-a706-acdf037f3178")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 187.96 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b1481b6-5f2f-48c5-a8d4-c38c484ab8f0")
+		(property "Reference" "D26"
+			(at 187.96 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 187.96 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "21a841a0-39b8-4988-9925-70536e57a7e4")
+		)
+		(pin "1"
+			(uuid "5addbe26-1a56-4c47-a686-bee9ea8d51cf")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 133.35 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f213566-4fa1-442d-ad12-caca53f0d466")
+		(property "Reference" "SWs"
+			(at 133.35 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 133.35 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+			(at 133.35 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3830,7 +7362,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 139.7 157.48 0)
+			(at 133.35 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3930,6 +7462,108 @@
 			(project "keyboard"
 				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
 					(reference "SWj")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 274.32 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a82215d5-845c-481c-81f1-4cd9f598a8bd")
+		(property "Reference" "D9"
+			(at 274.32 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 274.32 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 274.32 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 274.32 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 274.32 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 274.32 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d39b1de0-bf7d-4280-b86f-638ba95e1f87")
+		)
+		(pin "1"
+			(uuid "0be33fd2-cf1c-4e8e-ab2e-8e8d14f4913d")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -4096,8 +7730,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 120.65 144.78 0)
+		(lib_id "Device:D")
+		(at 190.5 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4106,9 +7740,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cc8520be-ac21-41f4-b7d3-23bc335c2834")
-		(property "Reference" "SWq"
-			(at 120.65 137.16 0)
+		(uuid "bf330d4e-dac6-4515-bd23-391d9a33c078")
+		(property "Reference" "D4"
+			(at 190.5 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4117,8 +7751,8 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 120.65 139.7 0)
+		(property "Value" "D"
+			(at 190.5 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4127,8 +7761,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 120.65 139.7 0)
+		(property "Footprint" ""
+			(at 190.5 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4139,7 +7773,211 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 139.7 0)
+			(at 190.5 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 190.5 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 190.5 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 190.5 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0554a7fb-1605-470e-99ba-df4baf4cd283")
+		)
+		(pin "1"
+			(uuid "cf0ed67e-45c5-421c-acb8-143021fd6e18")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 92.71 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2e931be-c770-4398-a5ca-6e56ddde4d04")
+		(property "Reference" "D12"
+			(at 92.71 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 92.71 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 92.71 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 92.71 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 92.71 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "abc25e45-6352-47ae-ba9c-a367ca1c0800")
+		)
+		(pin "1"
+			(uuid "81760375-566c-447d-9a14-0b9c0925cb6e")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 106.68 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc8520be-ac21-41f4-b7d3-23bc335c2834")
+		(property "Reference" "SWq"
+			(at 106.68 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 106.68 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+			(at 106.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4150,7 +7988,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 144.78 0)
+			(at 106.68 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4256,6 +8094,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 168.91 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "db27299a-1377-482b-8324-0adbbdd54d43")
+		(property "Reference" "D25"
+			(at 168.91 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 168.91 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 168.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 168.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 168.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1b234f88-5770-47d6-9b90-c8b4b358db71")
+		)
+		(pin "1"
+			(uuid "84064ba2-45fe-4d07-8018-3002f28333b2")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 215.9 168.91 0)
 		(unit 1)
@@ -4330,6 +8270,108 @@
 			(project "keyboard"
 				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
 					(reference "SWn")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 203.2 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e348bc0b-b682-4141-8683-6a837618c435")
+		(property "Reference" "D27"
+			(at 203.2 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 203.2 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 203.2 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 203.2 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 203.2 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a2bbf568-043c-4bbf-8de6-a252709923e0")
+		)
+		(pin "1"
+			(uuid "f9db29ba-5029-4e90-97b6-3c95c97b3fec")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D27")
 					(unit 1)
 				)
 			)
@@ -4497,7 +8539,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 163.83 168.91 0)
+		(at 162.56 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4508,7 +8550,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed072c8a-3c2a-4014-be97-14a6838faf5f")
 		(property "Reference" "SWc"
-			(at 163.83 161.29 0)
+			(at 162.56 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4518,7 +8560,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 163.83 163.83 0)
+			(at 162.56 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4528,7 +8570,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 163.83 163.83 0)
+			(at 162.56 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4539,7 +8581,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 163.83 0)
+			(at 162.56 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4550,7 +8592,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 163.83 168.91 0)
+			(at 162.56 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4570,6 +8612,312 @@
 			(project "keyboard"
 				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
 					(reference "SWc")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 170.18 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f170decd-d107-4778-9592-71b76e702472")
+		(property "Reference" "D30"
+			(at 170.18 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 170.18 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 170.18 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 170.18 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 170.18 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "78113421-644b-468a-b4ac-af6a4917b643")
+		)
+		(pin "1"
+			(uuid "a798c5e2-d092-4318-9e50-e02346306197")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 187.96 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f23f471a-8c9b-4184-a930-7397bce06abf")
+		(property "Reference" "D16"
+			(at 187.96 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 187.96 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 187.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 187.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 187.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0cce6416-f6ae-41f8-b91c-a9d581225ca9")
+		)
+		(pin "1"
+			(uuid "f83e16ef-5819-4ede-b30d-ea1216847fd5")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 219.71 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3b1a72b-77ca-4b22-93fc-4768a8878c71")
+		(property "Reference" "D28"
+			(at 219.71 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 219.71 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 219.71 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 219.71 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 219.71 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "80432351-2b70-4d1a-9625-b1082255f742")
+		)
+		(pin "1"
+			(uuid "d745abb4-b4ad-423e-9781-011265294dea")
+		)
+		(instances
+			(project "keyboard"
+				(path "/c79e8200-f685-454c-8fea-933957f9caaf"
+					(reference "D28")
 					(unit 1)
 				)
 			)
